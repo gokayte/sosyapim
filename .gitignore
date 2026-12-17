@@ -1,0 +1,10 @@
+referans-duvar.jpg
+referans-masa.jpg
+sosyapim-mevcut-site.html
+
+# Local Netlify folder and generated publish copy
+.netlify
+netlify-public/
+
+# Agent-specific setup files
+.agents/
